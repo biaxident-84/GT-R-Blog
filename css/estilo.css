@@ -1,0 +1,137 @@
+
+:root{
+    --texto-resaltado: #5b8cff;
+    --color-fondo: #0a0a0b;
+    --lineas: #212125;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 1px;
+    padding: 0;
+}
+
+body{
+    background-color: var(--color-fondo);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #dddde4;
+}
+/*----------------------------------------------*/
+
+/*========== HEADER ===============*/
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.img-encabezado{
+    width: 60px;
+}
+
+.titulo{
+    margin-left: 3px;
+    font-size: 16px;
+}
+
+.encabezado{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 25px;
+}
+
+.lista-header{
+    display: flex;
+    gap: 40px;
+    margin: 3px;
+    margin-right: 3rem;
+    padding: 8px;
+    list-style:none ;
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color:#dddde4;
+    font-size: medium;
+}
+
+
+/*============ HERO ===========*/
+.hero-img {
+    height: 30rem;
+    width: 45rem;
+    border-radius: 10px;
+}
+
+
+
+
+/*========== Historia =========*/
+.historia {
+    display: flex;
+    align-items:baseline;
+    margin: 0 3rem 20px 3rem;
+    border: 2px solid var(--lineas);
+    border-radius: 20px;
+}
+
+.titulo-historia {
+    color: var(--texto-resaltado);
+    font-size: xx-large;
+    padding: 0 0 0 70px;
+}
+
+#texto-hist{
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    margin: 20px 0 0 18rem;
+}
+
+.img-dos{
+    height: 26rem;
+    width: 48rem;
+    border-radius: 10px;
+    margin-left: 33rem;
+}
+
+
+
+/*============ Generaciones =============*/
+
+.generaciones{
+    border: 2px solid var(--lineas);
+    border-radius: 20px;
+    margin: 0 3rem 20px 3rem;
+
+}
+
+
+.tit-gen{
+    text-align: justify;
+    margin: 3rem 0 0 6rem;
+    font-size: xx-large;
+    color: var(--texto-resaltado);
+}
+
+
+.img.dos{
+    height: 30rem;
+}
+
+.lista-gen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin-top: 4rem;
+    margin-bottom: 30px;
+    list-style: none;
+}
+
+.img-list{
+    height:6rem ;
+    width: 8rem;
+    border-radius: 18px;
+}
