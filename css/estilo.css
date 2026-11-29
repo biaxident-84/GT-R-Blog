@@ -1,6 +1,6 @@
 
 :root{
-    --texto-resaltado: #5b8cff;
+    --texto-resaltado: #146caf;
     --color-fondo: #0a0a0b;
     --lineas: #212125;
 }
@@ -134,4 +134,25 @@ a{
     height:6rem ;
     width: 8rem;
     border-radius: 18px;
+}
+
+
+
+
+
+
+
+/*=========== FOOTER ===========*/
+.footer{
+    border: 2px solid var(--lineas);
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 15px;
+}
+
+.footer-img{
+    width: 60px;
+    margin-left: 30px;
 }
