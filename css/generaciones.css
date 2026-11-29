@@ -1,8 +1,88 @@
 
+/*========== PÁGINA DE GENERACIÓN ==========*/
+main{
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+}
 
-.img-hero{
-    width: 70rem;
-    height: 38rem;
-    margin-left: 6rem;
+.gen-hero{
+    padding: clamp(2rem, 6vw, 5rem) 0;
+    border-bottom: 1px solid var(--lineas);
+}
+
+.gen-periodo{
+    color: var(--texto-resaltado);
+    letter-spacing: .2em;
+    text-transform: uppercase;
+}
+
+.gen-hero h1{
+    font-size: clamp(3rem, 12vw, 8rem);
+    line-height: .95;
+}
+
+.gen-bloque{
+    padding: clamp(1.5rem, 4vw, 3rem) 0;
+    border-bottom: 1px solid var(--lineas);
+}
+
+.gen-bloque h2{
+    color: var(--texto-resaltado);
+    margin-bottom: 1rem;
+}
+
+.gen-bloque p{
+    max-width: 65ch;
+    line-height: 1.7;
+}
+
+.grilla-espec{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+}
+
+.espec{
+    padding: 1rem 1.25rem;
+    border: 2px solid var(--lineas);
+    border-radius: 12px;
+}
+
+.espec h3{
+    font-size: .85rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #a1a1aa;
+}
+
+.gen-img img,
+.galeria-grid img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     border-radius: 10px;
+}
+
+.gen-img{
+    aspect-ratio: 16 / 9;
+    max-width: 48rem;
+    margin-bottom: 1rem;
+}
+
+.galeria-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1rem;
+}
+
+.galeria-grid img{
+    aspect-ratio: 4 / 3;
+}
+
+.gen-nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2rem 0;
 }

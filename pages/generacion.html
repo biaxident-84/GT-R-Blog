@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GT-R Blog</title>
+    <link rel="icon" type="image/png" href="../Assets/gtr-logo.png">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="../css/generaciones.css">
+
+<body>
+
+    <!--============= HEADER =========================-->
+
+    <header class="header">
+
+        <div class="encabezado">
+            <img class="img-encabezado"  src="../Assets/gtr-logo.png" alt="logo-gtr">
+            <h1 class="titulo">GT-R Blog</h1>
+        </div>
+        
+        <nav>
+            <ul class="lista-header">
+                <li><a href="/index.html#historia">Historia</a></li>
+                <li><a href="/index.html#generaciones">Generaciones</a></li>
+                <li><a href="/index.html#curiosidades">Curiosidades</a></li>
+                <li><a href="/index.html#galeria">Galeria</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!--=================== PAGES/GENERACIÓN ==========================-->
+    <main id="contenido">
+        <section class="gen-hero">
+            <span id="gen-periodo" class="gen-periodo"></span>
+            <h1 id="gen-nombre"></h1>
+            <h2 id="gen-codigo"></h2>
+            <p id="gen-intro"></p>
+        </section>
+
+        <section class="gen-bloque">
+            <h2>El nacimiento de una leyenda</h2>
+            <p id="gen-historia"></p>
+        </section>
+
+        <section class="gen-bloque">
+            <h2>Ficha Técnica</h2>
+            <div id="grilla-espec" class="grilla-espec"></div>
+        </section>
+
+        <section id="motor" class="gen-bloque">
+            <h2 id="motor-titulo"></h2>
+            <div id="motor-img" class="gen-img"></div>
+            <p id="motor-texto"></p>
+        </section>
+
+        <section id="competicion" class="gen-bloque">
+            <h2 id="comp-titulo"></h2>
+            <p id="comp-texto"></p>
+            <div id="comp-img" class="gen-img"></div>
+        </section>
+
+        <section class="gen-bloque">
+            <h2>Galeria</h2>
+            <div id="galeria-grid" class="galeria-grid"></div>
+        </section>
+
+        <nav class="gen-nav" aria-label="Entre generaciones">
+            <a id="nav-anterior" href="#"></a>
+            <a href="../index.html#generaciones">Todas las generaciones</a>
+            <a id="nav-siguiente" href="#"></a>
+        </nav>
+
+    </main>
+
+        <!--=================== FOOTER =============================-->
+        <footer class="footer">
+            <img class="footer-img" src="/Assets/gtr-logo.png" alt="logo-gtr">
+            <p>GT-R Blog | Historia de una leyenda japonesa</p>
+            <p>2026 - Proyecto hecho por fans - sin relación con Nissan</p>
+        </footer>
+
+
+    <script src="../data/generaciones.js"></script>
+    <script src="../js/main.js"></script>    
+</body>
+</html>

@@ -16,11 +16,17 @@ body{
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     color: #dddde4;
 }
+
+/* Ninguna imagen puede ser más ancha que su contenedor */
+img{
+    max-width: 100%;
+}
 /*----------------------------------------------*/
 
 /*========== HEADER ===============*/
 .header{
     display: flex;
+    flex-wrap: wrap;              /* Si no entra, el menú baja de renglón */
     align-items: center;
     justify-content: space-between;
 }
@@ -43,13 +49,14 @@ body{
 
 .lista-header{
     display: flex;
+    flex-wrap: wrap;              
     gap: 40px;
     margin: 3px;
     margin-right: 3rem;
     padding: 8px;
-    list-style:none ;
-    list-style-type: none;
+    list-style: none;
 }
+
 a{
     text-decoration: none;
     color:#dddde4;
@@ -61,10 +68,10 @@ a{
 .hero-img {
     height: 30rem;
     width: 45rem;
+    max-width: 100%;              /* No se pasa del ancho de la pantalla */
+    object-fit: cover;            /* Si se achica, recorta en vez de deformar */
     border-radius: 10px;
 }
-
-
 
 
 /*========== Historia =========*/
@@ -89,9 +96,16 @@ a{
     margin: 20px 0 0 18rem;
 }
 
+/* El espacio entre párrafos que antes daban los <br> */
+#texto-hist p{
+    margin-bottom: 1.2rem;
+}
+
 .img-dos{
     height: 26rem;
     width: 48rem;
+    max-width: calc(100% - 33rem);  /* Respeta el margen izquierdo y no desborda */
+    object-fit: cover;              
     border-radius: 10px;
     margin-left: 33rem;
 }
@@ -104,62 +118,73 @@ a{
     border: 2px solid var(--lineas);
     border-radius: 20px;
     margin: 0 3rem 20px 3rem;
-
 }
 
-
 .tit-gen{
-    text-align: justify;
-    margin: 3rem 0 0 6rem;
+    text-align: center;
+    margin: 3rem 0 0 0rem;
     font-size: xx-large;
     color: var(--texto-resaltado);
 }
 
-
-.img.dos{
-    height: 30rem;
-}
-
+/* Grilla de tarjetas (antes era una columna larga) */
 .lista-gen{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));   /* 6 modelos = 3 x 2 */
     gap: 18px;
-    margin-top: 4rem;
-    margin-bottom: 30px;
+    margin: 4rem 3rem 30px 3rem;
     list-style: none;
 }
 
-.img-list{
-    height:6rem ;
-    width: 8rem;
+/* Cada <a> funciona como una tarjeta */
+.lista-gen a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 2px solid var(--lineas);
     border-radius: 18px;
 }
 
+.lista-gen a:hover{
+    border-color: var(--texto-resaltado);
+}
+
+.img-list{
+    width: 100%;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
 #btn-volver{
-    
+    width: 12rem;                 
+    margin: 0 auto 1rem auto;
     text-align: center;
     padding: 8px 0 7px 0;
     border-radius: 13px;
-    background-color: var(--texto-resaltado);
-    margin: 0 35rem 1rem 35rem;
+    border: 2px solid var(--lineas);
     font-weight: bold;
 }
 
-
-
+#btn-volver:hover{
+    border-color: var(--texto-resaltado);
+}
 
 
 /*=========== FOOTER ===========*/
 .footer{
     border: 2px solid var(--lineas);
     display: flex;
+    flex-wrap: wrap;              
     align-items: center;
     flex-direction: row;
     justify-content: space-evenly;
     gap: 15px;
-    height: 7rem;
+    min-height: 7rem;             /* height: así crece si el texto baja de renglón */
     width: 78rem;
+    max-width: calc(100% - 5rem); /* 3rem + 2rem de margen */
     margin: 0 2rem 1rem 3rem;
     border-radius: 20px;
 }
@@ -167,4 +192,64 @@ a{
 .footer-img{
     width: 60px;
     margin-left: 30px;
+}
+
+
+/*=========== PANTALLAS CHICAS ===========*/
+/* Notebook chica / tablet: se apila la historia y las tarjetas pasan a 2 columnas */
+@media (max-width: 1000px){
+    .historia{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .titulo-historia{
+        padding: 1.5rem 0 0 1.5rem;
+    }
+
+    #texto-hist{
+        margin: 0;
+        padding: 1.5rem;
+    }
+
+    .img-dos{
+        margin-left: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .tit-gen{
+        margin: 2rem 0 0 1.5rem;
+    }
+
+    .lista-gen{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Celular: tarjetas en una columna */
+@media (max-width: 600px){
+    .historia,
+    .generaciones{
+        margin-inline: 1rem;
+    }
+
+    .lista-gen{
+        grid-template-columns: 1fr;
+        margin: 2rem 1rem 30px 1rem;
+    }
+
+    .hero-img{
+        height: 16rem;
+    }
+
+    .lista-header{
+        gap: 16px;
+        margin-right: 3px;
+    }
+
+    .footer{
+        max-width: calc(100% - 2rem);
+        margin-inline: 1rem;
+    }
 }
