@@ -136,7 +136,15 @@ a{
     border-radius: 18px;
 }
 
-
+#btn-volver{
+    
+    text-align: center;
+    padding: 8px 0 7px 0;
+    border-radius: 13px;
+    background-color: var(--texto-resaltado);
+    margin: 0 35rem 1rem 35rem;
+    font-weight: bold;
+}
 
 
 
@@ -150,6 +158,10 @@ a{
     flex-direction: row;
     justify-content: space-evenly;
     gap: 15px;
+    height: 7rem;
+    width: 78rem;
+    margin: 0 2rem 1rem 3rem;
+    border-radius: 20px;
 }
 
 .footer-img{
