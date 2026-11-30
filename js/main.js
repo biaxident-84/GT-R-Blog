@@ -31,6 +31,8 @@ if (!gen) {
     $("gen-intro").textContent = gen.intro;
     $("gen-historia").textContent = gen.historia;
 
+    
+    //==================================================================
     // Ficha técnica: recorre el objeto specs
     for (const [titulo, valor] of Object.entries(gen.specs)) {
         const art = crear("article", "", "espec");
@@ -38,6 +40,8 @@ if (!gen) {
         $("grilla-espec").append(art);
     }
 
+
+    //======================================================================
     // Secciones opcionales
     if (gen.motor) {
         $("motor-titulo").textContent = gen.motor.titulo;
@@ -46,10 +50,23 @@ if (!gen) {
     } else {
         $("motor").hidden = true;
     }
+
+
+    //=========================================================================
     // (competicion es igual, con sus ids)
+    if (gen.competicion) {
+        $("comp-titulo").textContent = gen.competicion.titulo;
+        $("comp-texto").textContent = gen.competicion.texto;
+        $("comp-img").replaceChildren(crearImg(gen.competicion.imagen, gen.competicion.titulo));
+    } else {
+        $("competicion").hidden = true;
+    }
+
 
     gen.galeria.forEach((archivo) => $("galeria-grid").append(crearImg(archivo, gen.nombre)));
 
+
+    //======================================================================
     // Anterior / siguiente
     const prev = $("nav-anterior"), next = $("nav-siguiente");
     if (gen.anterior) {

@@ -31,7 +31,7 @@ const GENERACIONES = {
             "Tracción": "Trasera",
             "Transmisión": "Manual de 5 velocidades"
         },
-        galeria: ["kenmeri.jpeg", "kenmeri-list.jpg"],
+        galeria: ["kenemeri/kenmeri.jpeg", "kenmeri/kenmerigal1.jpeg", "kenmeri/kenmerigal2.jpeg", "kenmeri/kenmerigal4.jpeg"],
         anterior: "hakosuka",
         siguiente: "r32"
     },
@@ -49,7 +49,8 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS",
             "Transmisión": "Manual de 5 velocidades"
         },
-        galeria: ["r32-list.jpeg"],
+        competicion: {titulo:"", texto:"", imagen:"r32/r33racing.jpeg"},
+        galeria: ["r32-list.jpeg","r32/r32calsonic.jpeg", "r32/r32gojiraattack.jpeg", "r32/r32racing2.jpeg"],
         anterior: "kenmeri",
         siguiente: "r33"
     },
@@ -67,7 +68,7 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS",
             "Transmisión": "Manual de 5 velocidades"
         },
-        galeria: ["r33-list.jpeg", "r33racing.jpeg"],
+        galeria: ["r33/r33-mignightpurp.webp", "r33/r33-side.webp", "r33/r33-interior.webp"],
         anterior: "r32",
         siguiente: "r34"
     },
@@ -85,7 +86,7 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS Pro",
             "Transmisión": "Manual de 6 velocidades"
         },
-        galeria: ["r34azul.jpg", "r34blue.jpg", "r34-atrasgris.jpg", "gtr34-gristarde.jpg", "r34blanco-noche.jpg", "34atras-azul.jpg"],
+        galeria: ["r34/r34azul.jpg", "r34/r34blue.jpg", "r34/r34-atrasgris.jpg", "r34/gtr34-gristarde.jpg", "r34/r34blanco-noche.jpg", "r34/34atras-azul.jpg"],
         anterior: "r33",
         siguiente: "r35"
     },
@@ -103,7 +104,7 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS",
             "Transmisión": "Doble embrague de 6 velocidades"
         },
-        galeria: ["r35.jpeg", "",""],
+        galeria: ["r35/r35.jpeg", "",""],
         anterior: "r34",
         siguiente: null
     }
