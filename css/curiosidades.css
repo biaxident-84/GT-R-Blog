@@ -1,0 +1,91 @@
+main{
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+}
+
+.cur-hero{
+    padding: clamp(2rem, 6vw, 4rem) 0 1.5rem;
+}
+
+.cur-hero h2{
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    color: var(--texto-resaltado);
+}
+
+.cur-hero p{
+    max-width: 55ch;
+    line-height: 1.6;
+}
+
+/* Botones de filtro */
+.filtros{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.filtro{
+    padding: 8px 18px;
+    font-family: inherit;
+    font-size: medium;
+    color: #dddde4;
+    background: transparent;
+    border: 2px solid var(--lineas);
+    border-radius: 13px;
+    cursor: pointer;
+}
+
+.filtro:hover{
+    border-color: var(--texto-resaltado);
+}
+
+.filtro[aria-pressed="true"]{
+    background-color: var(--texto-resaltado);
+    border-color: var(--texto-resaltado);
+}
+
+/* Grilla de tarjetas */
+.grilla-cur{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 18px;
+    margin-bottom: 2rem;
+}
+
+.tarjeta{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid var(--lineas);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.tarjeta:hover{
+    border-color: var(--texto-resaltado);
+}
+
+.tarjeta img{
+    width: 100%;
+    height: 11rem;
+    object-fit: cover;
+}
+
+.tarjeta-cuerpo{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 1rem 1.25rem 1.25rem;
+}
+
+.tarjeta-etiqueta{
+    font-size: .8rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--texto-resaltado);
+}
+
+.tarjeta p{
+    line-height: 1.6;
+    color: #c9c8c4;
+}

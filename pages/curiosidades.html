@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosidades | GT-R Legacy</title>
+    <link rel="icon" type="image/png" href="../Assets/gtr-logo.png">
+    <link rel="stylesheet" href="../css/estilo.css">
+    <link rel="stylesheet" href="../css/curiosidades.css">
+</head>
+<body>
+    <!-- header igual, pero el link de Curiosidades apunta a: curiosidades.html -->
+     <header class="header">
+
+        <div class="encabezado">
+            <img class="img-encabezado"  src="../Assets/gtr-logo.png" alt="logo-gtr">
+            <h1 class="titulo">GT-R Legacy</h1>
+        </div>
+        
+        <nav>
+            <ul class="lista-header">
+                <li><a href="../index.html#historia">Historia</a></li>
+                <li><a href="../index.html#generaciones">Generaciones</a></li>
+                <li><a href="curiosidades.html">Curiosidades</a></li>
+                <li><a href="../index.html#galeria">Galeria</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <section class="cur-hero">
+            <h2>Curiosidades</h2>
+            <p>Historias, ediciones especiales y hazañas de la saga GT-R.</p>
+        </section>
+
+        <div class="filtros" role="group" aria-label="Filtrar curiosidades">
+            <button class="filtro" data-filtro="todas" aria-pressed="true">Todas</button>
+            <button class="filtro" data-filtro="godzilla" aria-pressed="false">Godzilla</button>
+            <button class="filtro" data-filtro="edicion" aria-pressed="false">Ediciones especiales</button>
+        </div>
+
+        <section id="lista-curiosidades" class="grilla-cur"></section>
+    </main>
+
+    <footer class="footer">
+        <img class="footer-img" src="/Assets/gtr-logo.png" alt="logo-gtr">
+        <p>GT-R Blog | Historia de una leyenda japonesa</p>
+        <p>2026 - Proyecto hecho por fans - sin relación con Nissan</p>
+    </footer>
+
+    <script src="../data/curiosidades.js"></script>
+    <script src="../js/curiosidades.js"></script>
+</body>
+</html>
