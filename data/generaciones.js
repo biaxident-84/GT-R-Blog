@@ -31,7 +31,7 @@ const GENERACIONES = {
             "Tracción": "Trasera",
             "Transmisión": "Manual de 5 velocidades"
         },
-        galeria: ["kenemeri/kenmeri.jpeg", "kenmeri/kenmerigal1.jpeg", "kenmeri/kenmerigal2.jpeg", "kenmeri/kenmerigal4.jpeg"],
+        galeria: ["kenmeri/kenmeri1.jpeg", "kenmeri/kenmerigal1.jpeg", "kenmeri/kenmerigal2.jpeg", "kenmeri/kenmerigal4.jpeg"],
         anterior: "hakosuka",
         siguiente: "r32"
     },
@@ -49,7 +49,8 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS",
             "Transmisión": "Manual de 5 velocidades"
         },
-        competicion: {titulo:"", texto:"", imagen:"r32/r33racing.jpeg"},
+        motor: { titulo: "Motor RB26DETT", imagen: "r32/r32-engine.jpeg", texto: "El RB26DETT fue desarrollado por Nissan para impulsar al Skyline GT-R R32 y cumplir con los requisitos de homologación del Grupo A. Era un motor adelantado a su época, diseñado para soportar altas exigencias y ofrecer un enorme potencial de preparación." },
+        competicion: {titulo:"Godzilla,la era dorada del R32", texto:"Fue diseñado con una intención concreta,competir en el campeonato japonés de turismos bajo el reglamento del grupo A. Ganó 29 carreras entre 1990 y 1993. ", imagen:"r32/r33racing.jpeg"},
         galeria: ["r32-list.jpeg","r32/r32calsonic.jpeg", "r32/r32gojiraattack.jpeg", "r32/r32racing2.jpeg"],
         anterior: "kenmeri",
         siguiente: "r33"
@@ -68,6 +69,8 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS",
             "Transmisión": "Manual de 5 velocidades"
         },
+        motor: { titulo: "Motor RB26DETT", imagen: "r33/r33-engine.jpeg", texto: "El R33 mantuvo el RB26DETT del R32, pero incorporó revisiones destinadas a mejorar su funcionamiento y confiabilidad." },
+        competicion: {titulo:"EL R33 en competición", texto:"El R33 tuvo su etapa competitiva desde 1995 hasta 1998 en la cuál tuvo que demostrar que podía evolucionar, adaptarse a nuevas categorías y competir contra máquinas mucho más especializadas", imagen:"r33/r33-racing6.jpeg"},
         galeria: ["r33/r33-mignightpurp.webp", "r33/r33-side.webp", "r33/r33-interior.webp"],
         anterior: "r32",
         siguiente: "r34"
@@ -86,6 +89,8 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS Pro",
             "Transmisión": "Manual de 6 velocidades"
         },
+        motor: { titulo: "Motor RB26DETT", imagen: "r34/r34-engine.jpeg", texto: "Con el R34, Nissan llevó el RB26DETT a una de sus versiones de calle más evolucionadas. No aumentó la cilindrada ni abandonó los dos turbos, pero introdujo cambios importantes en la sobrealimentación y en la respuesta del motor." },
+        competicion: { titulo: "El R34 en Competición", texto: "Su versión de competición fue desarrollada por equipos como NISMO y obtuvo importantes victorias y títulos.", imagen: "r34/r34-racing.jpeg" },
         galeria: ["r34/r34azul.jpg", "r34/r34blue.jpg", "r34/r34-atrasgris.jpg", "r34/gtr34-gristarde.jpg", "r34/r34blanco-noche.jpg", "r34/34atras-azul.jpg"],
         anterior: "r33",
         siguiente: "r35"
@@ -104,7 +109,9 @@ const GENERACIONES = {
             "Tracción": "Integral ATTESA E-TS",
             "Transmisión": "Doble embrague de 6 velocidades"
         },
-        galeria: ["r35/r35.jpeg", "",""],
+        motor: { titulo: "Motor VR38DETT", imagen: "r35/r35-engine.jpeg", texto: "A diferencia del RB226DETT, el VR38DETT utiliza una configuración V6 y fue diseñado específicamente para el R35" },
+        competicion: { titulo: "El R35 en Competición", texto: "El R35 tuvo una trayectoria extraordinaria en competición, especialmente en el campeonato japonés Super GT(GT500).", imagen: "r35/r35-racing.jpeg" },
+        galeria: ["r35/r35front.jpeg", "r35/r35back.jpeg", "r35/r35gal1.jpeg", "r35/r35gal5.jpeg"],
         anterior: "r34",
         siguiente: null
     }
