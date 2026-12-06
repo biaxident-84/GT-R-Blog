@@ -8,7 +8,7 @@ function crear(etiqueta, texto, clase) {
     return el;
 }
 
-const ETIQUETAS = { godzilla: "Godzilla", edicion: "Edición especial" };
+const ETIQUETAS = { godzilla: "Godzilla", edicion: "Edición especial", peliculas: "Películas" };
 
 function pintar(filtro) {
     lista.replaceChildren();

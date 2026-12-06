@@ -42,6 +42,20 @@ const CURIOSIDADES = [
         titulo: "R35 GT-R Nismo",
         texto: "La versión más radical del R35 de calle, un motor VR38DETT V6 biturbo de  3.8 litros con 600 CV y 652 Nm de par, tracción integral ATTESA E-TS, aerodinámica propia y un chasis reforzado para pista y una velocidad máxima de  315 a 316 Km/h.",
         imagen: "r35/r35-gtr-nismo.jpg"
+    },
+    {
+        tipo: "peliculas",
+        anio: "2003",
+        titulo: "2 Fast 2 Furious",
+        texto: "El vehiculo emblemático de Brian O'conner, personaje interpretado por Paul Walker. Su característica decoración plateada con franjas azules y luces de neón lo convirtieron en uno de los automoviles mas recordados de la franquicia. Posteriormente volvió a aparecer en Fast & Furious(2009) con una carroceria azul Bayside blue.",
+        imagen: "r34/r34-fastfurious.jpg"
+    },
+     {
+        tipo: "peliculas",
+        anio: "2023",
+        titulo: "Pelicula Gran Turismo",
+        texto: "El r35 aparece en la película Gran Turismo, inspirada en la historia real de Jean Mardenborough, un jugador que logró convertirse en piloto profesional mediante el programa GT Academy de Nissan y Playstation. En la película aparecen dos versiones destacadas: el GT-R R35 de calle, asociado a su paso por GT Academy, y el GT-R NISMO GT3, utilizado en su formación y trayectoria como piloto de competición.",
+        imagen: "r35/r35-granturismo.webp"
     }
 
 ];
