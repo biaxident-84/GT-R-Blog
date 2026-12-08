@@ -61,6 +61,17 @@ html{
     list-style: none;
 }
 
+.btn-lista{
+    border: 2px solid var(--lineas);
+    border-radius: 6px;
+    font-weight: bold;
+    padding: 3px;
+}
+
+.btn-lista:hover{
+    border-color: var(--texto-resaltado);
+}
+
 a{
     text-decoration: none;
     color:#dddde4;
