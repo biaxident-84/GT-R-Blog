@@ -11,7 +11,7 @@ const GENERACIONES = {
             "Potencia": "160 CV",
             "Tracción": "Trasera"
         },
-        motor: { titulo: "Motor S20", imagen: "hakosuka/hakosuka-engine.jpeg", texto: "..." },
+        motor: { titulo: "Motor S20", imagen: "hakosuka/hakosuka-engine.jpeg", texto: "Un bloque de 2.0 litros (1989cc) con configuración en línea, doble árbol de levas a la cabeza(DOHC) con 24 válvulas y tres carburadores Mikuni-Solex de doble cuerpo." },
         competicion: { titulo: "El Hakosuka en competición", texto: "Consiguió un récord impresionante de 52 victorias en carreras de turismos japonesas.", imagen: "hakosuka/hakosuka-racing.jpeg" },
         galeria: ["hakosuka/hako-gall1.jpeg", "hakosuka/hako-gal2.jpeg","hakosuka/hako-gal3.jpeg","hakosuka/hakosuka.back.jpeg"],
         anterior: null,
@@ -31,6 +31,7 @@ const GENERACIONES = {
             "Tracción": "Trasera",
             "Transmisión": "Manual de 5 velocidades"
         },
+        motor: { titulo: "Motor S20", imagen: "kenmeri/kenmeri-engine.webp", texto: "Heredó el mismo motor del Hakosuka sin ningúna modificación extra." },
         galeria: ["kenmeri/kenmeri1.jpeg", "kenmeri/kenmerigal1.jpeg", "kenmeri/kenmerigal2.jpeg", "kenmeri/kenmerigal4.jpeg"],
         anterior: "hakosuka",
         siguiente: "r32"

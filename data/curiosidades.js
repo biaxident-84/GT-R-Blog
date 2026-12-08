@@ -56,6 +56,13 @@ const CURIOSIDADES = [
         titulo: "Pelicula Gran Turismo",
         texto: "El r35 aparece en la película Gran Turismo, inspirada en la historia real de Jean Mardenborough, un jugador que logró convertirse en piloto profesional mediante el programa GT Academy de Nissan y Playstation. En la película aparecen dos versiones destacadas: el GT-R R35 de calle, asociado a su paso por GT Academy, y el GT-R NISMO GT3, utilizado en su formación y trayectoria como piloto de competición.",
         imagen: "r35/r35-granturismo.webp"
+    },
+    {
+        tipo:"edicion",
+        anio:"1988",
+        titulo:"Mine's Skyline",
+        texto:"Todo comenzó en 1985 cuando Michizo Niikura fundó su empresa de tunning buscando un estilo único y exclusivo. Ganó reconocimiento en 1988 con la introducción de su módulo de ECU VX-ROM para el R31, siendo de las primeras empresas en vender ECU'S reprogramadas para deportivos japoneses. A partir de ahí Mine's se consolidó como un especialista en la modificación de modelos R32,R33 y R34. Sus versiones como el icónico R34 V-Spec N1 eran reconocidas por su enfoque en el rendimiento puro y la capacidad de pista logrando potencias superiores a los 600bhp.",
+        imagen:"r34/r34-mines.jpg"
     }
 
 ];
