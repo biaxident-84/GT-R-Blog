@@ -99,6 +99,10 @@ a{
     padding: 3rem;
     margin: 20px 0 0 18rem;
 }
+.subtitulo{
+    color: var(--texto-resaltado);
+    margin-bottom: 8px;
+}
 
 /* El espacio entre párrafos que antes daban los <br> */
 #texto-hist p{
